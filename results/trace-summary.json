@@ -1,0 +1,100 @@
+{
+  "trace-ddp-2-fp32/trace-rank-0.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allreduce": 12
+    },
+    "communication_ms": 142.636728515625,
+    "overlap_ms": 82.5665244140625,
+    "overlap_fraction": 0.5788587923552792
+  },
+  "trace-ddp-2-fp32/trace-rank-1.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allreduce": 12
+    },
+    "communication_ms": 23.5598642578125,
+    "overlap_ms": 13.5351708984375,
+    "overlap_fraction": 0.5745012259121658
+  },
+  "trace-fsdp-2-fp32/trace-rank-0.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allgather": 161,
+      "reducescatter": 91,
+      "allreduce": 5
+    },
+    "communication_ms": 264.3009609375,
+    "overlap_ms": 205.6558994140625,
+    "overlap_fraction": 0.7781125679020688
+  },
+  "trace-fsdp-2-fp32/trace-rank-1.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allgather": 161,
+      "reducescatter": 91,
+      "allreduce": 5
+    },
+    "communication_ms": 145.0590615234375,
+    "overlap_ms": 109.6707783203125,
+    "overlap_fraction": 0.7560422435422468
+  },
+  "trace-pp-2-1f1b/trace-rank-0.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "sendrecv": 29,
+      "allreduce": 5
+    },
+    "communication_ms": 299.4239375,
+    "overlap_ms": 0.8709365234375,
+    "overlap_fraction": 0.0029087070683435257
+  },
+  "trace-pp-2-1f1b/trace-rank-1.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "sendrecv": 29,
+      "allreduce": 5
+    },
+    "communication_ms": 85.6792880859375,
+    "overlap_ms": 1.1715888671875,
+    "overlap_fraction": 0.013674120004503076
+  },
+  "trace-pp-2-gpipe/trace-rank-0.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "sendrecv": 50,
+      "allreduce": 5
+    },
+    "communication_ms": 378.7778251953125,
+    "overlap_ms": 98.008322265625,
+    "overlap_fraction": 0.25874883835950035
+  },
+  "trace-pp-2-gpipe/trace-rank-1.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "sendrecv": 51,
+      "allreduce": 5
+    },
+    "communication_ms": 102.2259755859375,
+    "overlap_ms": 17.2458916015625,
+    "overlap_fraction": 0.1687036147389421
+  },
+  "trace-tp-2-fp32/trace-rank-0.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allreduce": 1012
+    },
+    "communication_ms": 1778.0853642578124,
+    "overlap_ms": 0.0,
+    "overlap_fraction": 0.0
+  },
+  "trace-tp-2-fp32/trace-rank-1.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allreduce": 1012
+    },
+    "communication_ms": 334.4352236328125,
+    "overlap_ms": 0.0,
+    "overlap_fraction": 0.0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "trace-hybrid-4/trace-rank-0.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allgather": 600,
+      "allreduce": 2028,
+      "reducescatter": 315
+    },
+    "communication_ms": 5938.299481445312,
+    "overlap_ms": 901.782275390625,
+    "overlap_fraction": 0.15185867237048506
+  },
+  "trace-hybrid-4/trace-rank-1.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allgather": 600,
+      "allreduce": 2020,
+      "reducescatter": 312
+    },
+    "communication_ms": 6944.060518554687,
+    "overlap_ms": 1045.2884853515625,
+    "overlap_fraction": 0.15052986398354795
+  },
+  "trace-hybrid-4/trace-rank-2.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allreduce": 2020,
+      "allgather": 600,
+      "reducescatter": 312
+    },
+    "communication_ms": 5717.079716796875,
+    "overlap_ms": 1368.434638671875,
+    "overlap_fraction": 0.23935902706610707
+  },
+  "trace-hybrid-4/trace-rank-3.json": {
+    "gpu_kernels_present": true,
+    "collective_kernel_counts": {
+      "allreduce": 2020,
+      "allgather": 600,
+      "reducescatter": 312
+    },
+    "communication_ms": 6114.63240234375,
+    "overlap_ms": 1259.7665712890625,
+    "overlap_fraction": 0.20602490687848898
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "causality_and_batch_order": "passed",
+  "update_max_abs_difference": {
+    "ddp": 1.6763806343078613e-07,
+    "tp": 1.0738149285316467e-06,
+    "fsdp": 1.6763806343078613e-07,
+    "hybrid": 8.009374141693115e-07
+  },
+  "resume_max_abs_difference": {
+    "ddp": 1.862645149230957e-09,
+    "tp": 0.0,
+    "fsdp": 0.0,
+    "hybrid": 0.0
+  },
+  "crash_drill": {
+    "failed_after_update": 6,
+    "restored_update": 4,
+    "replayed_updates": 2,
+    "recovery_seconds": 5.3576819896698,
+    "max_abs_difference": 0.0
+  },
+  "fsdp_reshard": {
+    "2-to-4": {
+      "restored_update": 2,
+      "largest_weight_difference": 1.4901161193847656e-08,
+      "optimizer_state": "within tolerance"
+    },
+    "4-to-2": {
+      "restored_update": 2,
+      "largest_weight_difference": 3.306195139884949e-08,
+      "optimizer_state": "within tolerance"
+    }
+  }
+}

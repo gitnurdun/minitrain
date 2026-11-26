@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env/
+raw/
+data/
+runs/
+
+# Large local experiment artifacts
+results/**/*.tar
+results/**/*-traces.tar.gz

@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "source": "gitenberg-lang-five-train-two-held-out",
+  "dtype": "<u2",
+  "vocab_size": 4096,
+  "eos_id": 0,
+  "tokenizer_sha256": "fe053a5a5745b60f4b0da12d1e58908ec719f90df232e45546ea9b38b64a0b11",
+  "splits": {
+    "train": {
+      "stories": 5,
+      "tokens": 769362,
+      "sha256": "dcd86d212d806ec0f5c22542455b4f3d9ea369a755a2304e27906602b1f4d1a9",
+      "inputs": [
+        {
+          "name": "503.txt",
+          "sha256": "1dc3c13543d1a3b7baaa76f84dd45f444652cad9ea434c4849c32b66f073a29b"
+        },
+        {
+          "name": "641.txt",
+          "sha256": "64d94d6cce1b31d436a5e7279499d34c5929e84147d310834e2a06852108a284"
+        },
+        {
+          "name": "2435.txt",
+          "sha256": "1735d559df861fd499298e6f360909037703259ebe37d2ada27545f24213ceb2"
+        },
+        {
+          "name": "3282.txt",
+          "sha256": "070ec704aa27581f14d475b15a40ee3f2e3ff702ec43aefca6b81134426f218b"
+        },
+        {
+          "name": "5615.txt",
+          "sha256": "7ddf4492bc8c85e9905778507200a39d90440fa1e35a5d684433a0757f581fd8"
+        }
+      ]
+    },
+    "valid": {
+      "stories": 2,
+      "tokens": 306324,
+      "sha256": "622ce4eeca897dcdcec39e417b54c6bf908f726f2cf64d2e2951b58b01dabbde",
+      "inputs": [
+        {
+          "name": "6746.txt",
+          "sha256": "afc0d6cec507ca6b8106fd1109390c88e7989a199fa650229a51f7edec7ce747"
+        },
+        {
+          "name": "28096.txt",
+          "sha256": "c2196feb9368629f29f1e2d76a82f28ad43c16c6da7d813c9e803121c56f4ae1"
+        }
+      ]
+    }
+  }
+}

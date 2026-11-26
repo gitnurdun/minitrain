@@ -1,0 +1,44 @@
+[
+  {
+    "id": 503,
+    "split": "train",
+    "url": "https://github.com/GITenberg/The-Blue-Fairy-Book_503/blob/master/503-0.txt",
+    "git_blob_sha1": "eb3d3c4bfa86a7f96748c35acb3166c43c7484cc"
+  },
+  {
+    "id": 641,
+    "split": "train",
+    "url": "https://github.com/GITenberg/The-Violet-Fairy-Book_641/blob/master/641-0.txt",
+    "git_blob_sha1": "49f921c4f06b8b5d1675df206e161e748a529e16"
+  },
+  {
+    "id": 2435,
+    "split": "train",
+    "url": "https://github.com/GITenberg/The-Crimson-Fairy-Book_2435/blob/master/2435-0.txt",
+    "git_blob_sha1": "5ceeac781c0de731e267492038cf6fa101023c68"
+  },
+  {
+    "id": 3282,
+    "split": "train",
+    "url": "https://github.com/GITenberg/The-Brown-Fairy-Book_3282/blob/master/3282-0.txt",
+    "git_blob_sha1": "a00448a66787cd86a6c15f0381d06e14d418651d"
+  },
+  {
+    "id": 5615,
+    "split": "train",
+    "url": "https://github.com/GITenberg/The-Pink-Fairy-Book_5615/blob/master/5615-0.txt",
+    "git_blob_sha1": "bd4828482e22764619156a89d9f4eb2424994c20"
+  },
+  {
+    "id": 6746,
+    "split": "valid",
+    "url": "https://github.com/GITenberg/The-Grey-Fairy-Book_6746/blob/master/6746-0.txt",
+    "git_blob_sha1": "bed2d46ca67752fa5bc2e324c66d69f0f4a3f0e7"
+  },
+  {
+    "id": 28096,
+    "split": "valid",
+    "url": "https://github.com/GITenberg/The-Lilac-Fairy-Book_28096/blob/master/28096.txt",
+    "git_blob_sha1": "afeac417b048ec126eb4bc1c47869366e6cb5c76"
+  }
+]

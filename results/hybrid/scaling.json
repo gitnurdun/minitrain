@@ -1,0 +1,695 @@
+{
+  "visible_devices": [
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "throughput": {
+    "ddp-2": {
+      "parameters": 91245312,
+      "dataset": "gitenberg-lang-five-train-two-held-out",
+      "tokens_per_second": 11569.754609821044,
+      "seconds_per_step": 1.4161516666412353,
+      "peak_allocated_bytes": 2723842048,
+      "runs": [
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795681753.1454701,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.4686279296875,
+          "grad_norm": 0.4604504406452179,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 11635.38803840493,
+          "seconds_per_step": 1.4081180572509766,
+          "memory_bytes": [
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            }
+          ]
+        },
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795681782.8401725,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.4686279296875,
+          "grad_norm": 0.46045100688934326,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 11504.121181237158,
+          "seconds_per_step": 1.4241852760314941,
+          "memory_bytes": [
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            }
+          ]
+        }
+      ]
+    },
+    "fsdp-2": {
+      "parameters": 91245312,
+      "dataset": "gitenberg-lang-five-train-two-held-out",
+      "tokens_per_second": 9659.232293594985,
+      "seconds_per_step": 1.696238136291504,
+      "peak_allocated_bytes": 1699850240,
+      "runs": [
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795681816.6623487,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.4686279296875,
+          "grad_norm": 0.4604504108428955,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 9704.395087346998,
+          "seconds_per_step": 1.6883071899414062,
+          "memory_bytes": [
+            {
+              "peak_allocated": 1699850240,
+              "parameters": 182490624,
+              "gradients": 182490624,
+              "optimizer_state": 364981248
+            },
+            {
+              "peak_allocated": 1699850240,
+              "parameters": 182490624,
+              "gradients": 182490624,
+              "optimizer_state": 364981248
+            }
+          ]
+        },
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795681852.9990141,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.4686279296875,
+          "grad_norm": 0.4604506194591522,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 9614.069499842974,
+          "seconds_per_step": 1.7041690826416016,
+          "memory_bytes": [
+            {
+              "peak_allocated": 1699850240,
+              "parameters": 182490624,
+              "gradients": 182490624,
+              "optimizer_state": 364981248
+            },
+            {
+              "peak_allocated": 1699850240,
+              "parameters": 182490624,
+              "gradients": 182490624,
+              "optimizer_state": 364981248
+            }
+          ]
+        }
+      ]
+    },
+    "ddp-4": {
+      "parameters": 91245312,
+      "dataset": "gitenberg-lang-five-train-two-held-out",
+      "tokens_per_second": 22353.93457869593,
+      "seconds_per_step": 0.7329509973526,
+      "peak_allocated_bytes": 2723842048,
+      "runs": [
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 4,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795682366.9932034,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.468627166748047,
+          "grad_norm": 0.4604506492614746,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 22455.56210274805,
+          "seconds_per_step": 0.7296187877655029,
+          "memory_bytes": [
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            }
+          ]
+        },
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 4,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795682388.047009,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.468627166748047,
+          "grad_norm": 0.46045026183128357,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 22252.307054643818,
+          "seconds_per_step": 0.7362832069396973,
+          "memory_bytes": [
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            },
+            {
+              "peak_allocated": 2723842048,
+              "parameters": 364981248,
+              "gradients": 364981248,
+              "optimizer_state": 729962496
+            }
+          ]
+        }
+      ]
+    },
+    "fsdp-4": {
+      "parameters": 91245312,
+      "dataset": "gitenberg-lang-five-train-two-held-out",
+      "tokens_per_second": 18955.923912342212,
+      "seconds_per_step": 0.8643237113952636,
+      "peak_allocated_bytes": 1317619712,
+      "runs": [
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 4,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795682410.6017647,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.468627166748047,
+          "grad_norm": 0.46045076847076416,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 18990.499354450752,
+          "seconds_per_step": 0.8627471923828125,
+          "memory_bytes": [
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            },
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            },
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            },
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            }
+          ]
+        },
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 4,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795682433.9018595,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.468627166748047,
+          "grad_norm": 0.46045032143592834,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 18921.348470233672,
+          "seconds_per_step": 0.8659002304077148,
+          "memory_bytes": [
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            },
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            },
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            },
+            {
+              "peak_allocated": 1317619712,
+              "parameters": 91245312,
+              "gradients": 91245312,
+              "optimizer_state": 182490624
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid-4": {
+      "parameters": 91245312,
+      "dataset": "gitenberg-lang-five-train-two-held-out",
+      "tokens_per_second": 10948.492829429279,
+      "seconds_per_step": 1.4969289302825928,
+      "peak_allocated_bytes": 1035832320,
+      "runs": [
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 2,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795682466.6284134,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.4686279296875,
+          "grad_norm": 0.4604508876800537,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 10755.061245782377,
+          "seconds_per_step": 1.5233757972717286,
+          "memory_bytes": [
+            {
+              "peak_allocated": 1035308032,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            },
+            {
+              "peak_allocated": 1022200832,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            },
+            {
+              "peak_allocated": 1030589440,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            },
+            {
+              "peak_allocated": 1035832320,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            }
+          ]
+        },
+        {
+          "parameters": 91245312,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 2,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795682499.3649461,
+          "step": 14,
+          "updates": 10,
+          "tokens": 163840,
+          "tokens_seen": 229376,
+          "loss": 6.468626403808594,
+          "grad_norm": 0.4604514241218567,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 11141.92441307618,
+          "seconds_per_step": 1.470482063293457,
+          "memory_bytes": [
+            {
+              "peak_allocated": 1030726656,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            },
+            {
+              "peak_allocated": 1031638016,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            },
+            {
+              "peak_allocated": 1027443712,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            },
+            {
+              "peak_allocated": 1031638016,
+              "parameters": 97555968,
+              "gradients": 97555968,
+              "optimizer_state": 195111936
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "capacity": {
+    "ddp": [
+      {
+        "microbatch": 16,
+        "status": "nvml_allocator_error"
+      },
+      {
+        "microbatch": 8,
+        "status": "fit",
+        "measurement": {
+          "parameters": 213943296,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 4,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795698918.8953671,
+          "step": 3,
+          "updates": 2,
+          "tokens": 98304,
+          "tokens_seen": 147456,
+          "loss": 7.466559410095215,
+          "grad_norm": 12.646066665649414,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 10182.150568364505,
+          "seconds_per_step": 4.827270984649658,
+          "memory_bytes": [
+            {
+              "peak_allocated": 13222408192,
+              "parameters": 855773184,
+              "gradients": 855773184,
+              "optimizer_state": 1711546368
+            },
+            {
+              "peak_allocated": 13222408192,
+              "parameters": 855773184,
+              "gradients": 855773184,
+              "optimizer_state": 1711546368
+            },
+            {
+              "peak_allocated": 13222408192,
+              "parameters": 855773184,
+              "gradients": 855773184,
+              "optimizer_state": 1711546368
+            },
+            {
+              "peak_allocated": 13222408192,
+              "parameters": 855773184,
+              "gradients": 855773184,
+              "optimizer_state": 1711546368
+            }
+          ]
+        }
+      }
+    ],
+    "fsdp": [
+      {
+        "microbatch": 16,
+        "status": "nvml_allocator_error"
+      },
+      {
+        "microbatch": 8,
+        "status": "fit",
+        "measurement": {
+          "parameters": 213943296,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 4,
+            "tensor": 1,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795699081.956982,
+          "step": 3,
+          "updates": 2,
+          "tokens": 98304,
+          "tokens_seen": 147456,
+          "loss": 7.46655797958374,
+          "grad_norm": 12.646077156066895,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 10163.87901697148,
+          "seconds_per_step": 4.835948944091797,
+          "memory_bytes": [
+            {
+              "peak_allocated": 9782579200,
+              "parameters": 213943296,
+              "gradients": 213943296,
+              "optimizer_state": 427886592
+            },
+            {
+              "peak_allocated": 9782579200,
+              "parameters": 213943296,
+              "gradients": 213943296,
+              "optimizer_state": 427886592
+            },
+            {
+              "peak_allocated": 9782579200,
+              "parameters": 213943296,
+              "gradients": 213943296,
+              "optimizer_state": 427886592
+            },
+            {
+              "peak_allocated": 9782579200,
+              "parameters": 213943296,
+              "gradients": 213943296,
+              "optimizer_state": 427886592
+            }
+          ]
+        }
+      }
+    ],
+    "hybrid": [
+      {
+        "microbatch": 32,
+        "status": "nvml_allocator_error"
+      },
+      {
+        "microbatch": 16,
+        "status": "fit",
+        "measurement": {
+          "parameters": 213943296,
+          "dataset": "gitenberg-lang-five-train-two-held-out",
+          "parallel_shape": {
+            "data": 2,
+            "tensor": 2,
+            "pipeline": 1
+          },
+          "event": "benchmark",
+          "attempt": 0,
+          "unix_time": 1795699131.9761412,
+          "step": 3,
+          "updates": 2,
+          "tokens": 98304,
+          "tokens_seen": 147456,
+          "loss": 7.466552257537842,
+          "grad_norm": 12.645894050598145,
+          "lr": 5.9999999999999995e-05,
+          "skipped_updates": 0,
+          "loss_scale": 1.0,
+          "tokens_per_second": 7660.243405864679,
+          "seconds_per_step": 6.416506290435791,
+          "memory_bytes": [
+            {
+              "peak_allocated": 12609486848,
+              "parameters": 222365696,
+              "gradients": 222365696,
+              "optimizer_state": 444731392
+            },
+            {
+              "peak_allocated": 12612370432,
+              "parameters": 222365696,
+              "gradients": 222365696,
+              "optimizer_state": 444731392
+            },
+            {
+              "peak_allocated": 12605554688,
+              "parameters": 222365696,
+              "gradients": 222365696,
+              "optimizer_state": 444731392
+            },
+            {
+              "peak_allocated": 12612370432,
+              "parameters": 222365696,
+              "gradients": 222365696,
+              "optimizer_state": 444731392
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "profiles": [
+    "trace-hybrid-4/trace-rank-0.json",
+    "trace-hybrid-4/trace-rank-1.json",
+    "trace-hybrid-4/trace-rank-2.json",
+    "trace-hybrid-4/trace-rank-3.json"
+  ],
+  "data_sha256": "45edef23fb6f559cb78d98d4393e1845e706ea7c47b0ca7a00e592b39511e936",
+  "capacity_visible_devices": [
+    "2",
+    "4",
+    "5",
+    "6"
+  ],
+  "profile_visible_devices": [
+    "2",
+    "4",
+    "5",
+    "6"
+  ]
+}

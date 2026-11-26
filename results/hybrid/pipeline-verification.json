@@ -1,0 +1,9 @@
+{
+  "causality_and_batch_order": "passed",
+  "update_max_abs_difference": {
+    "pp": 0.0
+  },
+  "resume_max_abs_difference": {
+    "pp": 0.0
+  }
+}

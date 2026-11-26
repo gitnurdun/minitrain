@@ -1,0 +1,22 @@
+{
+  "causality_and_batch_order": "passed",
+  "update_max_abs_difference": {
+    "ddp": 3.166496753692627e-08,
+    "tp": 5.699694156646729e-07,
+    "pp": 0.0,
+    "fsdp": 4.0978193283081055e-08
+  },
+  "resume_max_abs_difference": {
+    "ddp": 0.0,
+    "tp": 0.0,
+    "pp": 0.0,
+    "fsdp": 0.0
+  },
+  "crash_drill": {
+    "failed_after_update": 6,
+    "restored_update": 4,
+    "replayed_updates": 2,
+    "recovery_seconds": 5.515155792236328,
+    "max_abs_difference": 0.0
+  }
+}
